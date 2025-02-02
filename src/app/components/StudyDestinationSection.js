@@ -61,7 +61,7 @@ const StudyDestinationSection = () => {
         backgroundPosition: "center",
       }}
     >
-      <div className="py-[80px]">
+      <div className="lg:py-[80px] py-[40px]">
         <SectionTitle
           title="Find Your Perfect Study Destination and Shape Your Future Globally"
           color="text-white"
@@ -106,7 +106,7 @@ const StudyDestinationSection = () => {
           </Swiper>
         </div>
         <div className="flex justify-center items-center pb-[80px]">
-          <button className="text-green text-[25px] bg-white px-6 py-2 rounded-[9px]">
+          <button className="text-green text-sm lg:text-[25px] bg-white px-6 py-2 rounded-[9px]">
             Book a Free Consultation
           </button>
         </div>

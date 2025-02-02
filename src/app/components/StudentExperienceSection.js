@@ -32,7 +32,7 @@ const StudentExperienceSection = () => {
                 />
             </div>
             <div className='container mx-auto'>
-                <div className='grid grid-cols-1 lg:grid-cols-4 px-4 lg:px-0 py-[50px]'>
+                <div className='grid grid-cols-1 gap-5 lg:gap-0 lg:grid-cols-4 px-4 lg:px-0 py-[50px]'>
                     {cards.map((card, index) => (
                         <div 
                             key={index} 

@@ -46,8 +46,8 @@ const Banner = () => {
             >
               <div className="absolute inset-0 bg-gradient-to-b from-black/80 to-black/65"></div>
               <div className="absolute inset-0 flex items-center justify-start container mx-auto px-4">
-                <div className="text-white">
-                  <h1 className="text-4xl font-bold max-w-[578px] text-[45px] leading-tight lg:mb-10 mb-6 tracking-wider">{slide.text}</h1>
+                <div className="text-white lg:ml-28">
+                  <h1 className="text-[30px] lg:text-[45px] font-bold lg:max-w-[578px] leading-tight lg:mb-10 mb-6 tracking-wider">{slide.text}</h1>
                   <Button text={slide.buttonText} icon={rightArrow} onClick={() => alert('Button clicked!')} />
                 </div>
               </div>
