@@ -89,7 +89,7 @@ const StudentSuccessSection = () => {
                     {/* Map over the studentData array to render SwiperSlides */}
                     {studentData.map((student) => (
                         <SwiperSlide key={student.id}>
-                            <div className='border-[#EEEFF2] border rounded-[7px] p-6'>
+                            <div className='border-[#EEEFF2] border rounded-[7px] p-6 m-3'>
                                 <div>
                                     <p className='text-black text-sm font-medium border-b border-gray-200'>{student.quote}</p>
                                 </div>
@@ -113,10 +113,10 @@ const StudentSuccessSection = () => {
                     ))}
                 </Swiper>
                 {/* Custom Navigation Buttons with PNG Icons */}
-                <div className="custom-swiper-button-prev absolute -left-10 top-1/2 transform -translate-y-1/2 z-10 cursor-pointer">
+                <div className="custom-swiper-button-prev absolute left-0 lg:-left-10 top-1/2 transform -translate-y-1/2 z-10 cursor-pointer">
                     <img src="/images/chev-left.svg" alt="Previous" className="w-8 h-8" />
                 </div>
-                <div className="custom-swiper-button-next absolute -right-10 top-1/2 transform -translate-y-1/2 z-10 cursor-pointer">
+                <div className="custom-swiper-button-next absolute right-0 lg:-right-10 top-1/2 transform -translate-y-1/2 z-10 cursor-pointer">
                     <img src="/images/chev-right.svg" alt="Next" className="w-8 h-8" />
                 </div>
             </div>
