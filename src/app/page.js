@@ -5,6 +5,7 @@ import StatsDisplay from "./components/StatsDisplay";
 import AboutSection from "./components/AboutSection";
 import StudyDestinationSection from "./components/StudyDestinationSection";
 import StudentExperienceSection from "./components/StudentExperienceSection";
+import StudentSuccessSection from "./components/StudentSuccessSection";
 
 export default function Home() {
   return (
@@ -14,6 +15,7 @@ export default function Home() {
       <AboutSection></AboutSection>
       <StudyDestinationSection></StudyDestinationSection>
       <StudentExperienceSection></StudentExperienceSection>
+      <StudentSuccessSection></StudentSuccessSection>
     </div>
   );
 }
