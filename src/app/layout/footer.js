@@ -4,7 +4,7 @@ export default function Footer() {
       <div className="container mx-auto text-start">
         <div className="flex flex-col lg:flex-row justify-between px-7 lg:px-0">
           <div className="lg:w-[15%]">
-            <div className="flex items-center justify-start mb-2">
+            <div className="flex items-center justify-start mb-2 gap-2">
               <img src="images/uniglobe-logo.svg" alt="UniGlobe Consulting" className="h-auto w-auto" />
               <img src="images/guiding-success-logo.svg" alt="UniGlobe Consulting" className="h-auto w-auto" />
             </div>
